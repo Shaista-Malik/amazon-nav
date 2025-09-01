@@ -1,0 +1,132 @@
+*{
+    padding: 0px;
+    margin:0px;
+    border:0px;
+}
+nav{
+    background-color: hsl(0, 15%, 6%);
+    height: 75px;
+}
+.left-ctrl-btns {
+    width: 17%;
+}
+.left-ctrl-btns img{
+height: 40px;
+width: 80px;
+margin-left: 8px;
+
+
+}
+
+ .left-ctrl-btns li a:hover{
+    border: 1px solid white;
+     padding: 6px 8px;
+     margin-left: 15px;
+} 
+.left-ctrl-btns li{
+list-style: none;
+
+
+}
+.left-ctrl-btns li a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 8px 8px;
+}
+
+
+                            /*  ...........search bar css */
+.search-bar{
+width: 64%;
+display: flex;
+align-items: center;
+                            }
+.search-bar li{
+list-style: none;
+text-decoration: none;
+ }
+
+
+
+ .btn1{
+    height: 40px;
+    width: 60px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: 1px solid grey;
+ }
+ .btn1:hover{
+background-color: rgb(229, 229, 227);
+cursor: pointer;
+ }
+
+.searchbox{
+    height: 40px;
+    width: 805px;
+       border: 1px solid grey;
+       border-left: none;
+       outline: none;
+       padding-left: 5px;
+}
+.icon{
+    height: 40px;
+    width: 50px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    background-color: rgb(232, 163, 37);
+       border: 1px solid grey;
+}
+.icon:hover{
+    background-color:orange;
+    cursor: pointer;
+}
+
+.searching:hover{
+/* background-color: orange; */
+border: 2px solid orange
+
+}
+
+                                 /* ........right ctrl btns css */
+.right-ctrl-btns{
+    width: 25%;
+   padding-right: 0px;
+ }
+.right-ctrl-btns li {
+list-style: none;
+padding: 8px 8px; 
+
+justify-content: space-between;
+/* margin: 5px; */
+}
+.flag img{
+    height: 15px;
+    width: 15px;
+}
+.right-ctrl-btns a{
+    text-decoration: none;
+    color: white;
+}
+
+.right-ctrl-btns a:hover{
+    border: 1px solid white;
+  
+      display: flex;
+    align-items: center;
+      /* padding: 4px 6px; */
+      padding: 4px
+   
+
+}
+
+              /* utility classes */
+.d-flex{
+    display: flex;
+   
+}
+
+.align-items-center{
+    align-items: center;
+}
